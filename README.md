@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c9ff&height=220&section=header&text=Vansh%20Dixit&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20ML%20Engineer&descAlignY=58&descSize=20" />
 
 <a href="https://vanshdixit.me">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=Undefatigable;Building+with+C%2B%2B%2C+JS+%26+Python;Grinding+DSA+%26+ML+one+day+at+a+time;Welcome+to+my+profile+%F0%9F%91%8B" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=Undefatigable;Building+with+C%2B%2B%2C+JS+%26+Python;Grinding+DSA+%26+ML+one+day+at+a+time;Welcome+to+my+profile" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -17,22 +17,26 @@
 <a href="https://vanshdixit.me">
   <img src="https://img.shields.io/badge/Portfolio-00C9FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
+<a href="https://waterplane.in">
+  <img src="https://img.shields.io/badge/WaterPlane-0f2027?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyQzguMTMgMiA1IDUuMTMgNSAxNGE3IDcgMCAwIDAgMTQgMGMwLTguODctMy4xMy0xMi03LTEyeiIvPjwvc3ZnPg%3D%3D&logoColor=white" />
+</a>
 
 </div>
 
 <br/>
 
-## 🧠 About Me
+## About Me
 
-- 🎯 Currently sharpening my **Data Structures & Algorithms**
-- 📊 Exploring **Data Analysis & Machine Learning** through side projects
-- 🛠️ Comfortable across the stack — from **C++** systems thinking to **MERN** web apps to **Python** data pipelines
-- 🌱 Tagline says it all: **Undefatigable** — I don't stop building
-- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/vanshdixit/) or check out [my portfolio](https://vanshdixit.me)
+- Currently sharpening my **Data Structures & Algorithms**
+- Exploring **Data Analysis & Machine Learning** through side projects
+- Comfortable across the stack — from **C++** systems thinking to **MERN** web apps to **Python** data pipelines
+- Part of [**WaterPlane**](https://waterplane.in)
+- Tagline says it all: **Undefatigable** — I don't stop building
+- Reach me on [LinkedIn](https://www.linkedin.com/in/vanshdixit/) or check out [my portfolio](https://vanshdixit.me)
 
 <br/>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
@@ -68,7 +72,7 @@
 
 <br/>
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -87,27 +91,7 @@
 
 <br/>
 
-## 🏆 Trophies
-
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=BatteryOrVansh&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&row=1" />
-</div>
-
-<br/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/BatteryOrVansh/BatteryOrVansh/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-</div>
-
-> ⚙️ **To activate the snake animation above:** add a GitHub Action to your profile repo (`BatteryOrVansh/BatteryOrVansh`) — see setup notes at the bottom of this file. Until then, this image will show as broken.
-
-<br/>
-
-<div align="center">
-
-### 💬 "The tireless keep building, while others rest."
 
 <img src="https://komarev.com/ghpvc/?username=BatteryOrVansh&style=for-the-badge&color=00c9ff&label=Profile+Views" />
 
