@@ -1,100 +1,93 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:00c9ff&height=220&section=header&text=Vansh%20Dixit&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20ML%20Engineer&descAlignY=58&descSize=20" />
-
-<a href="https://vanshdixit.me">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=Undefatigable;Building+with+C%2B%2B%2C+JS+%26+Python;Grinding+DSA+%26+ML+one+day+at+a+time;Welcome+to+my+profile" alt="Typing SVG" />
+<a href="https://battery-or-vansh-github-io.vercel.app">
+  <img src="./assets/header.svg" width="100%" alt="Vansh Dixit — Co-Founder & Tech Lead @ WaterPlane"/>
 </a>
 
-<br/>
+<a href="https://battery-or-vansh-github-io.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=E8283F&center=true&vCenter=true&width=720&lines=Undefatigable.;Co-Founder+%26+Tech+Lead+%40+WaterPlane;Shipping+products+where+LLMs+do+real+work;Vaultheist+winner.+ISRO+state+finalist.;Next+chapter%3A+loading..." alt="Typing intro"/>
+</a>
 
-<a href="https://www.linkedin.com/in/vanshdixit/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://leetcode.com/u/VanshDixit/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-<a href="https://vanshdixit.me">
-  <img src="https://img.shields.io/badge/Portfolio-00C9FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://waterplane.in">
-  <img src="https://img.shields.io/badge/WaterPlane-0f2027?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyQzguMTMgMiA1IDUuMTMgNSAxNGE3IDcgMCAwIDAgMTQgMGMwLTguODctMy4xMy0xMi03LTEyeiIvPjwvc3ZnPg%3D%3D&logoColor=white" />
-</a>
+<br/><br/>
+
+<a href="https://battery-or-vansh-github-io.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-0A0A0A?style=for-the-badge&logo=vercel&logoColor=E8283F&labelColor=0A0A0A&color=E8283F" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/vanshdixit/"><img src="https://img.shields.io/badge/LINKEDIN-0A0A0A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0U4MjgzRiI%2BPHBhdGggZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NiAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6Ii8%2BPC9zdmc%2B" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/VanshDixit/"><img src="https://img.shields.io/badge/LEETCODE-0A0A0A?style=for-the-badge&logo=leetcode&logoColor=E8283F" alt="LeetCode"/></a>
+<a href="mailto:officialvanshdixit@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0A0A0A?style=for-the-badge&logo=gmail&logoColor=E8283F" alt="Email"/></a>
+<img src="https://komarev.com/ghpvc/?username=BatteryOrVansh&style=for-the-badge&color=E8283F&labelColor=0A0A0A&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
-<br/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## About Me
+## `❯ whoami`
 
-- Currently sharpening my **Data Structures & Algorithms**
-- Exploring **Data Analysis & Machine Learning** through side projects
-- Comfortable across the stack — from **C++** systems thinking to **MERN** web apps to **Python** data pipelines
-- Part of [**WaterPlane**](https://waterplane.in)
-- Tagline says it all: **Undefatigable** — I don't stop building
-- Reach me on [LinkedIn](https://www.linkedin.com/in/vanshdixit/) or check out [my portfolio](https://vanshdixit.me)
+<div align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="whoami — Vansh Dixit, Co-Founder & Tech Lead @ WaterPlane"/>
+</div>
 
-<br/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## Tech Stack
+## `❯ ls ./battle-tested`
+
+<div align="center">
+  <a href="https://battery-or-vansh-github-io.vercel.app/projects">
+    <img src="./assets/projects.svg" width="100%" alt="Glide UpSkill · PRAMAAN · Vaayu Darshak"/>
+  </a>
+  <sub>Three hackathons. Three podiums. Full write-ups on <a href="https://battery-or-vansh-github-io.vercel.app/projects">the portfolio</a>.</sub>
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## `❯ cat ./arsenal`
 
 <div align="center">
 
-**Languages**
+**Languages** &nbsp;·&nbsp; **Web** &nbsp;·&nbsp; **Infra & tools**
 
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=cpp,c,py,js,ts,html,css&theme=dark" alt="C++, C, Python, JavaScript, TypeScript, HTML, CSS"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,tailwind,supabase,firebase&theme=dark" alt="React, Next.js, Node.js, Express, MongoDB, Tailwind, Supabase, Firebase"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vercel,linux,vscode,postman&theme=dark" alt="Git, GitHub, Vercel, Linux, VS Code, Postman"/>
 
-**Web / MERN Stack**
-
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-
-**Data & ML**
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
-<img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-
-**Tools**
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+<img src="https://img.shields.io/badge/GENERATIVE_AI-0A0A0A?style=for-the-badge&logo=googlegemini&logoColor=E8283F" alt="Generative AI"/>
+<img src="https://img.shields.io/badge/LLMs-0A0A0A?style=for-the-badge&logo=huggingface&logoColor=E8283F" alt="LLMs"/>
+<img src="https://img.shields.io/badge/SCIKIT--LEARN-0A0A0A?style=for-the-badge&logo=scikitlearn&logoColor=E8283F" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/PANDAS-0A0A0A?style=for-the-badge&logo=pandas&logoColor=E8283F" alt="Pandas"/>
+<img src="https://img.shields.io/badge/QA_%26_API_TESTING-0A0A0A?style=for-the-badge&logo=postman&logoColor=E8283F" alt="QA & API testing"/>
 
 </div>
 
-<br/>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-## GitHub Stats
+## `❯ git log --graph ./journey`
+
+<div align="center">
+  <img src="./assets/timeline.svg" width="100%" alt="Journey timeline, May 2024 to Feb 2026"/>
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
+## `❯ ./stats --live`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=BatteryOrVansh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0D1117&title_color=00C9FF&icon_color=00C9FF&text_color=c9d1d9" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BatteryOrVansh&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C9FF&text_color=c9d1d9" />
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=BatteryOrVansh&show_icons=true&hide_rank=true&count_private=true&hide_border=true&border_radius=12&bg_color=0A0A0A&title_color=E8283F&icon_color=E8283F&text_color=C9D1D9&custom_title=Vansh%27s%20GitHub%20Stats" alt="GitHub stats"/>
+<img height="180" src="https://streak-stats.demolab.com/?user=BatteryOrVansh&hide_border=true&border_radius=12&background=0A0A0A&ring=E8283F&fire=E8283F&currStreakLabel=E8283F&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B8B8B&stroke=2A1014" alt="GitHub streak"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=BatteryOrVansh&theme=tokyonight&hide_border=true&background=0D1117&ring=00C9FF&fire=00C9FF&currStreakLabel=00C9FF" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BatteryOrVansh&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00C9FF&line=00C9FF&point=ffffff" width="98%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BatteryOrVansh/BatteryOrVansh/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BatteryOrVansh/BatteryOrVansh/output/snake-light.svg"/>
+  <img src="https://raw.githubusercontent.com/BatteryOrVansh/BatteryOrVansh/output/snake-dark.svg" width="100%" alt="Snake eating my contribution graph"/>
+</picture>
 
 </div>
 
 <br/>
 
 <div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=BatteryOrVansh&style=for-the-badge&color=00c9ff&label=Profile+Views" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c9ff,50:2c5364,100:0f2027&height=100&section=footer" />
-
+  <img src="./assets/footer.svg" width="100%" alt="It's showtime, folks."/>
 </div>
