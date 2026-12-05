@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460" role="img" aria-label="whoami: Vansh Dixit, Co-Founder and Tech Lead at WaterPlane, B.Tech CSE student building full-stack and GenAI products">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1a0a0d"/><stop offset="1" stop-color="#120809"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8283f"/><stop offset="0.5" stop-color="#3a0d14"/><stop offset="1" stop-color="#e8283f"/>
+    </linearGradient>
+    <style>
+      text{white-space:pre;font-family:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;font-size:17px}
+      .prompt{fill:#e8283f;font-weight:700}
+      .cmd{fill:#f5f5f5}
+      .out{fill:#a8a8a8}
+      .hi{fill:#ffffff;font-weight:700}
+      .red{fill:#ff5a6e}
+      .ln{opacity:0;animation:show .01s forwards}
+      @keyframes show{to{opacity:1}}
+      .cur{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="996" height="456" rx="14" fill="#0b0b0b" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M2 16a14 14 0 0 1 14-14h968a14 14 0 0 1 14 14v26H2z" fill="url(#bar)"/>
+  <circle cx="28" cy="22" r="7" fill="#e8283f"/><circle cx="52" cy="22" r="7" fill="#5c1a24"/><circle cx="76" cy="22" r="7" fill="#3a3a3a"/>
+  <text x="500" y="27" text-anchor="middle" style="font-size:13px" fill="#7a7a7a">vansh@waterplane: ~ — zsh — 120×32</text>
+
+  <!-- Each command line types itself (clip width animates), output lines pop in after it. -->
+  <defs>
+    <clipPath id="c1"><rect x="20" y="60" height="30" width="0"><animate attributeName="width" dur="0.6s" begin="0.3s" fill="freeze" calcMode="discrete" values="0;40;80;120;160;200;240;400" keyTimes="0;.14;.28;.42;.56;.7;.84;1"/></rect></clipPath>
+    <clipPath id="c2"><rect x="20" y="125" height="30" width="0"><animate attributeName="width" dur="0.7s" begin="1.7s" fill="freeze" calcMode="discrete" values="0;50;100;150;200;250;300;500" keyTimes="0;.14;.28;.42;.56;.7;.84;1"/></rect></clipPath>
+    <clipPath id="c3"><rect x="20" y="215" height="30" width="0"><animate attributeName="width" dur="0.7s" begin="3.2s" fill="freeze" calcMode="discrete" values="0;50;100;150;200;250;300;500" keyTimes="0;.14;.28;.42;.56;.7;.84;1"/></rect></clipPath>
+    <clipPath id="c4"><rect x="20" y="330" height="30" width="0"><animate attributeName="width" dur="0.7s" begin="4.7s" fill="freeze" calcMode="discrete" values="0;50;100;150;200;250;300;500" keyTimes="0;.14;.28;.42;.56;.7;.84;1"/></rect></clipPath>
+  </defs>
+
+  <g clip-path="url(#c1)"><text x="24" y="80"><tspan class="prompt">❯ </tspan><tspan class="cmd">whoami</tspan></text></g>
+  <text class="ln out" x="24" y="108" style="animation-delay:1.0s">→ <tspan class="hi">Vansh Dixit</tspan> · Co-Founder &amp; Tech Lead <tspan class="red">@ WaterPlane</tspan> · B.Tech CSE '23</text>
+
+  <g clip-path="url(#c2)"><text x="24" y="145"><tspan class="prompt">❯ </tspan><tspan class="cmd">cat ./what-i-do.md</tspan></text></g>
+  <text class="ln out" x="24" y="173" style="animation-delay:2.5s">→ ship full-stack products where <tspan class="hi">LLMs do real work</tspan></text>
+  <text class="ln out" x="24" y="198" style="animation-delay:2.7s">→ led a 3-engineer team · cut operational latency <tspan class="red">40%</tspan></text>
+
+  <g clip-path="url(#c3)"><text x="24" y="235"><tspan class="prompt">❯ </tspan><tspan class="cmd">ls ./trophies --sort=time</tspan></text></g>
+  <text class="ln out" x="24" y="263" style="animation-delay:4.0s"><tspan class="red">★</tspan> <tspan class="hi">WINNER</tspan>         Vaultheist Hackathon             Oct 2025</text>
+  <text class="ln out" x="24" y="288" style="animation-delay:4.2s"><tspan class="red">★</tspan> <tspan class="hi">STATE FINALIST</tspan> ISRO Hackathon                   Jul 2025</text>
+  <text class="ln out" x="24" y="313" style="animation-delay:4.4s"><tspan class="red">★</tspan> <tspan class="hi">FINALIST</tspan>       TechKriti · IIT Kanpur           Mar 2025</text>
+
+  <g clip-path="url(#c4)"><text x="24" y="350"><tspan class="prompt">❯ </tspan><tspan class="cmd">echo $MOTTO</tspan></text></g>
+  <text class="ln" x="24" y="388" style="animation-delay:5.6s;font-size:22px"><tspan class="red" font-weight="700">"Undefatigable."</tspan><tspan class="out"> — I don't stop building.</tspan></text>
+
+  <g class="ln" style="animation-delay:6.2s">
+    <text x="24" y="430"><tspan class="prompt">❯ </tspan></text>
+    <rect class="cur" x="46" y="415" width="11" height="20" fill="#e8283f"/>
+  </g>
+</svg>

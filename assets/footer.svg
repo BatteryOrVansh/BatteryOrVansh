@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="It's showtime, folks.">
+  <defs>
+    <linearGradient id="w" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8283f"/><stop offset="1" stop-color="#5a0c18"/>
+    </linearGradient>
+    <style>
+      .t{font:900 34px 'Segoe UI Black','Segoe UI',Inter,Helvetica,Arial,sans-serif;letter-spacing:6px}
+      .m{font:13px 'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;letter-spacing:4px}
+      .flick{animation:f 4s infinite}
+      @keyframes f{0%,92%,100%{opacity:1}93%{opacity:.3}95%{opacity:1}96%{opacity:.5}}
+    </style>
+  </defs>
+  <path fill="url(#w)" opacity=".35">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 120 Q300 80 600 120 T1200 120 V200 H0Z;M0 120 Q300 160 600 120 T1200 120 V200 H0Z;M0 120 Q300 80 600 120 T1200 120 V200 H0Z"/>
+  </path>
+  <path fill="url(#w)" opacity=".6">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0 145 Q300 175 600 145 T1200 145 V200 H0Z;M0 145 Q300 115 600 145 T1200 145 V200 H0Z;M0 145 Q300 175 600 145 T1200 145 V200 H0Z"/>
+  </path>
+  <path fill="#e8283f">
+    <animate attributeName="d" dur="5s" repeatCount="indefinite"
+      values="M0 172 Q300 160 600 172 T1200 172 V200 H0Z;M0 172 Q300 184 600 172 T1200 172 V200 H0Z;M0 172 Q300 160 600 172 T1200 172 V200 H0Z"/>
+  </path>
+  <text class="t flick" x="600" y="62" text-anchor="middle" fill="#e8283f">IT'S SHOWTIME, FOLKS.</text>
+  <text class="m" x="600" y="92" text-anchor="middle" fill="#8b8b8b">— VANSH DIXIT · UNDEFATIGABLE —</text>
+</svg>
